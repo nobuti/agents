@@ -100,7 +100,7 @@ Mantén los pasos 1-4 en una sola ventana de contexto. La higiene de contexto y 
 | Skill | Qué hace |
 | --- | --- |
 | `bob` | Router con playbooks: propone el flujo que encaja, lo ejecuta con evidencia y configura el repo (`/bob setup`). |
-| `grill-with-docs` | Entrevista implacable que afina un plan y crea ADRs y glosario sobre la marcha. |
+| `grill-with-docs` | Entrevista implacable que afina un plan y, al terminar, propone de una vez los términos de glosario y los ADRs. |
 | `to-spec` | Sintetiza la conversación en un spec y lo publica en el tracker. |
 | `to-tickets` | Divide un plan en tickets tracer-bullet con aristas de bloqueo. |
 | `implement` | Implementa un ticket o spec con `/tdd` y `/code-review`. |
