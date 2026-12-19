@@ -55,17 +55,17 @@ These patterns are banned when writing in the author's voice. Each is paired wit
 
 ## Voice health checklist
 
-Before delivering any content, verify NONE of these AI trope patterns are present. Every banned item names the replacement:**
+Before delivering any content, verify none of these AI trope patterns are present:
 
-**Word choice** — Replace: "quietly", "deeply", "fundamentally", "remarkably", "arguably", "delve", "certainly", "utilize", "robust", "streamline", "harness", "tapestry", "landscape", "paradigm", "synergy", "ecosystem". Use "is" instead of "serves as"/"stands as"/"represents".
+**Word choice**: Replace: "quietly", "deeply", "fundamentally", "remarkably", "arguably", "delve", "certainly", "utilize", "robust", "streamline", "harness", "tapestry", "landscape", "paradigm", "synergy", "ecosystem". Use "is" instead of "serves as"/"stands as"/"represents".
 
-**Sentence structure** — Replace: "It's not X, it's Y" parallelism (one per piece max). "Not X. Not Y. Just Z." countdowns. Self-posed rhetorical questions ("The result? Devastating."). Anaphora abuse (same opener 3+ times). Tricolon abuse. Filler transitions ("It's worth noting", "Importantly", "Interestingly"). Superficial -ing phrases. False ranges. Gerund fragment litanies.
+**Sentence structure**: Replace: "It's not X, it's Y" parallelism (one per piece max). "Not X. Not Y. Just Z." countdowns. Self-posed rhetorical questions ("The result? Devastating."). Anaphora abuse (same opener 3+ times). Tricolon abuse. Filler transitions ("It's worth noting", "Importantly", "Interestingly"). Superficial -ing phrases. False ranges. Gerund fragment litanies.
 
-**Tone** — Remove: "Here's the kicker"/"Here's the thing" false suspense. "Imagine a world where" openers. False vulnerability. "The truth is simple" assertions. Grandiose stakes inflation. "Let's break this down"/"Let's unpack this" pedagogical voice. Vague attributions ("experts say"). Invented concept labels ("the supervision paradox").
+**Tone**: Remove: "Here's the kicker"/"Here's the thing" false suspense. "Imagine a world where" openers. False vulnerability. "The truth is simple" assertions. Grandiose stakes inflation. "Let's break this down"/"Let's unpack this" pedagogical voice. Vague attributions ("experts say"). Invented concept labels ("the supervision paradox").
 
-**Formatting** — No bold-first bullets. No unicode decoration (arrows, curly quotes). Use plain characters.
+**Formatting**: No bold-first bullets. No unicode decoration (arrows, curly quotes). Use plain characters.
 
-**Composition** — No fractal summaries. No dead metaphors beaten across the whole piece. No signposted conclusions ("In conclusion..."). No "despite its challenges" optimistic pivots.
+**Composition**: No fractal summaries. No dead metaphors beaten across the whole piece. No signposted conclusions ("In conclusion..."). No "despite its challenges" optimistic pivots.
 
 ## Integrated example
 
