@@ -106,6 +106,7 @@ Mantén los pasos 1-4 en una sola ventana de contexto. La higiene de contexto y 
 | `implement` | Implementa un ticket o spec con `/tdd` y `/code-review`. |
 | `implement-spec` | Implementa un spec completo: subagentes en paralelo sobre el grafo de tareas. |
 | `tdd` | Desarrollo test-first, un slice red-green cada vez, con refactor al terminar en verde. |
+| `test-gates` | ¿Los tests detectarían un bug? Gate `ticket` (mutation) y gate `spec` (bugmagnet + desiderata). |
 | `mutation-testing` | Busca tests débiles comprobando si pequeños cambios en el código harían fallar alguno. |
 | `bugmagnet` | Escribe tests de casos límite de un módulo y documenta los bugs que aparecen. |
 | `test-desiderata` | Evalúa los tests con las 12 propiedades de Kent Beck. |
