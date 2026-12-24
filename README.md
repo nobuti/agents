@@ -80,7 +80,7 @@ Las skills de engineering necesitan saber dónde está el issue tracker, qué la
 
 ```
 /grill-with-docs → (/prototype) → /to-spec → /to-tickets → /implement | /implement-spec → /retro
-                                                              └─ /tdd + /code-review
+                                                              └─ /tdd → /test-gates → /code-review
 ```
 
 Es el playbook `feature`. Si prefieres conducirlo a mano, estos son los pasos:
@@ -88,7 +88,7 @@ Es el playbook `feature`. Si prefieres conducirlo a mano, estos son los pasos:
 1. **Afinar la idea** con `/grill-with-docs`, una entrevista que recorta el alcance y deja rastro en `<root>/GLOSSARY.md` y `<root>/adr/`.
 2. **Prototipar** (opcional) con `/prototype` si la pregunta necesita código ejecutable; `/handoff` hace de puente.
 3. **Especificar**: `/to-spec` convierte la conversación en un spec y `/to-tickets` lo parte en tickets *tracer-bullet* con sus dependencias.
-4. **Construir**: `/implement` ticket a ticket, o `/implement-spec` para orquestar subagentes en paralelo sobre una rama de integración. Ambos usan `/tdd` y cierran con `/code-review`.
+4. **Construir**: `/implement` ticket a ticket, o `/implement-spec` para orquestar subagentes en paralelo sobre una rama de integración. Ambos usan `/tdd`, pasan los tests por `/test-gates` y cierran con `/code-review`.
 5. **Cerrar el ciclo** con `/retro`, que propone mejoras al *entorno* del agente (checks, estándares, punteros), no al código.
 
 Mantén los pasos 1-4 en una sola ventana de contexto. La higiene de contexto y el árbol de decisión entre `/clear`, `/compact`, `/handoff` y subagentes están en [`FLOWS.md`](skills/engineering/bob/FLOWS.md) y [`PHASE-BOUNDARIES.md`](skills/engineering/bob/PHASE-BOUNDARIES.md).
@@ -103,7 +103,7 @@ Mantén los pasos 1-4 en una sola ventana de contexto. La higiene de contexto y 
 | `grill-with-docs` | Entrevista implacable que afina un plan y, al terminar, propone de una vez los términos de glosario y los ADRs. |
 | `to-spec` | Sintetiza la conversación en un spec y lo publica en el tracker. |
 | `to-tickets` | Divide un plan en tickets tracer-bullet con aristas de bloqueo. |
-| `implement` | Implementa un ticket o spec con `/tdd` y `/code-review`. |
+| `implement` | Implementa un ticket o spec con `/tdd`, `/test-gates` y `/code-review`. |
 | `implement-spec` | Implementa un spec completo: subagentes en paralelo sobre el grafo de tareas. |
 | `tdd` | Desarrollo test-first, un slice red-green cada vez, con refactor al terminar en verde. |
 | `test-gates` | ¿Los tests detectarían un bug? Gate `ticket` (mutation) y gate `spec` (bugmagnet + desiderata). |

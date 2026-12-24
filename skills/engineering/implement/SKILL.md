@@ -5,10 +5,12 @@ description: "Implement a piece of work based on a spec or set of tickets. Use w
 
 Implement the work described by the user in the spec or tickets.
 
-Use /tdd where possible, at pre-agreed seams.
+Note the current `HEAD` before you start: it is the **base ref** for the gates and the review.
 
-Run typechecking regularly, single test files regularly, and the full test suite once at the end.
+1. Build with /tdd where possible, at the seams the spec or ticket names. Run typechecking and single test files regularly.
+2. Call the Skill tool with `test-gates`: the `ticket` gate, against the base ref. If this work completes the spec, run the `spec` gate too, against the commit the spec's work started from.
+3. Run the full test suite, then commit your work to the current branch.
+4. Call the Skill tool with `code-review`, with the base ref as the fixed point.
+5. Decide every finding: fix it, or dismiss it with a one-line reason. If anything changed, run the full test suite again and commit. One review pass is enough.
 
-Once done, use /code-review to review the work.
-
-Commit your work to the current branch.
+Report the surviving mutants, the bugs found, and each review finding with its decision.
