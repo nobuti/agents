@@ -1,7 +1,6 @@
 ---
 name: implement-spec
-description: "Implement the result of /to-spec and /to-tickets in code."
-disable-model-invocation: true
+description: "Implement a whole spec and its tickets on one integration branch, with parallel subagents. Use when the user asks to build an entire spec at once, or another skill reaches that step."
 ---
 
 You have been provided a spec. This spec should have tickets associated with it, describing how to implement the spec.

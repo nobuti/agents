@@ -17,7 +17,7 @@ No request given? Ask one line: "What do you want to do?" Do not list skills.
 2. **Read [FLOWS.md](FLOWS.md).** Evidence: name the flow you will follow.
 3. **Classify and propose.** Match the request to one playbook in [playbooks/](playbooks/): [feature](playbooks/feature.md), [bug](playbooks/bug.md), [triage](playbooks/triage.md), [wayfinder](playbooks/wayfinder.md), [architecture](playbooks/architecture.md), [research](playbooks/research.md), [review](playbooks/review.md), [quick](playbooks/quick.md). Read the chosen file, then PROPOSE: playbook name, why, the task list. WAIT for the user's confirmation. Ambiguous: name the two best candidates and ask.
 4. **Load the task list.** After confirmation, copy the playbook's steps verbatim into the task list (TodoWrite). A skipped step stays visible with a one-line reason; never drop or reorder silently.
-5. **Execute.** Invoke each step's skill with the Skill tool. Delegate by role per [models.md](models.md). Mark a step done only after its output exists.
+5. **Execute.** Invoke each step's skill with the Skill tool. A skill marked `disable-model-invocation: true` (`/triage`, `/wayfinder`, `/improve-codebase-architecture`, `/handoff`, `/retro`) only runs when the user types it: name the command, wait, and resume the playbook from there. Delegate by role per [models.md](models.md). Mark a step done only after its output exists.
 6. **Evidence gate.** Before reporting success, show per success criterion of the playbook its proof: command run plus output, file read, or test result. A claim without a run or read is labelled "Unverified".
 7. **Sticky.** Follow-up messages stay in the current playbook until the user says "new task"; then go to step 3.
 
