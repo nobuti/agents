@@ -72,7 +72,7 @@ Before delivering any content, verify none of these AI trope patterns are presen
 **Prompt:** Write a short post about finding that an AI coding tool wasn't as useful as expected.
 
 **Output:**
-I spent two weeks using [tool] on a real project. Not a demo, not a tutorial, a thing I actually needed to ship.
+I spent two weeks using [tool] on a real project, one I actually needed to ship.
 
 Some parts were genuinely good. Boilerplate disappeared. Repetitive refactors that would've taken an afternoon took minutes.
 
