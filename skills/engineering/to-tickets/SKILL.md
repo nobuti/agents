@@ -31,12 +31,15 @@ Break the work into **tracer bullet** tickets.
 - A completed slice is demoable or verifiable on its own
 - Each slice is sized to fit in a single fresh context window
 - Any prefactoring should be done first
+- The first slice after it is the smallest version someone could use end to end; later slices widen it
 
 </vertical-slice-rules>
 
 Give each ticket its **blocking edges**: the other tickets that must complete before it can start. A ticket with no blockers can start immediately.
 
 **Wide refactors are the exception to vertical slicing.** A **wide refactor** is one mechanical change (rename a column, retype a shared symbol) whose **blast radius** fans across the whole codebase, so a single edit breaks thousands of call sites at once and no vertical slice can land green. Don't force it into a tracer bullet; sequence it as **expand–contract**. First expand: add the new form beside the old so nothing breaks. Then migrate the call sites over in batches sized by blast radius (per package, per directory), each batch its own ticket blocked by the expand, keeping CI green batch to batch because the old form still exists. Finally contract: delete the old form once no caller remains, in a ticket blocked by every migrate batch. When even the batches can't stay green alone, keep the sequence but let them share an integration branch that all block a final integrate-and-verify ticket; green is promised only there.
+
+**Changes that can break production** (schema, data, public API, service swap) also say, per ticket, how to undo it once deployed and what must not ship in the same deployment: a schema change and the code that depends on it, a backfill and the switch to reading it, a removal and its deprecation.
 
 ### 4. Quiz the user
 
@@ -45,12 +48,14 @@ Present the proposed breakdown as a numbered list. For each ticket, show:
 - **Title**: short descriptive name
 - **Blocked by**: which other tickets (if any) must complete first
 - **What it delivers**: the end-to-end behaviour this ticket makes work
+- **Undo**: only for changes that can break production
 
 Ask the user:
 
 - Does the granularity feel right? (too coarse / too fine)
 - Are the blocking edges correct: does each ticket only depend on tickets that genuinely gate it?
 - Should any tickets be merged or split further?
+- Is the first slice really the smallest useful one?
 
 Iterate until the user approves the breakdown.
 
@@ -75,6 +80,12 @@ Do NOT close or modify any parent issue.
 
 **Status:** ready-for-agent
 
+**Seams and behaviours to test:** the agreed seam, and the observable outcomes to check at it.
+
+**Verify:** the commands that prove it works (tests, typecheck, lint).
+
+**Undo and deploy:** only for changes that can break production; omit otherwise.
+
 - [ ] Acceptance criterion 1
 - [ ] Acceptance criterion 2
 
@@ -94,6 +105,18 @@ The end-to-end behaviour this ticket makes work, from the user's perspective, no
 
 - [ ] Criterion 1
 - [ ] Criterion 2
+
+## Seams and behaviours to test
+
+The agreed seam, and the observable outcomes to check at it.
+
+## Verify
+
+The commands that prove it works (tests, typecheck, lint).
+
+## Undo and deploy
+
+Only for changes that can break production; omit this section otherwise.
 
 ## Blocked by
 

@@ -58,12 +58,14 @@ Exception: if a prototype produced a snippet that encodes a decision more precis
 A list of testing decisions that were made. Include:
 
 - A description of what makes a good test (only test external behavior, not implementation details)
+- The seams agreed with the user: the builder takes them as settled and won't ask again
+- The behaviors to test at each seam, as observable outcomes
 - Which modules will be tested
 - Prior art for the tests (i.e. similar types of tests in the codebase)
 
 ## Out of Scope
 
-A description of the things that are out of scope for this spec.
+A description of the things that are out of scope for this spec, including whatever the scope cut left for later.
 
 ## Further Notes
 

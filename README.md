@@ -85,7 +85,7 @@ Las skills de engineering necesitan saber dónde está el issue tracker, qué la
 
 Es el playbook `feature`. Si prefieres conducirlo a mano, estos son los pasos:
 
-1. **Afinar la idea** con `/grill-with-docs`, una entrevista que deja rastro en `<root>/GLOSSARY.md` y `<root>/adr/`.
+1. **Afinar la idea** con `/grill-with-docs`, una entrevista que recorta el alcance y deja rastro en `<root>/GLOSSARY.md` y `<root>/adr/`.
 2. **Prototipar** (opcional) con `/prototype` si la pregunta necesita código ejecutable; `/handoff` hace de puente.
 3. **Especificar**: `/to-spec` convierte la conversación en un spec y `/to-tickets` lo parte en tickets *tracer-bullet* con sus dependencias.
 4. **Construir**: `/implement` ticket a ticket, o `/implement-spec` para orquestar subagentes en paralelo sobre una rama de integración. Ambos usan `/tdd` y cierran con `/code-review`.

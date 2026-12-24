@@ -5,6 +5,12 @@ description: A relentless interview to sharpen a plan or design, then records th
 
 Call the Skill tool with "grilling" and run the interview to the end. Keep the rounds on decisions; don't stop mid-interview to edit docs.
 
+When the plan is something to build, make the last round a **scope cut**, each question with your recommended answer:
+
+- Are there several stories hiding in this one? "Manage users" is create, edit, delete and list; "and", "or" and "including" usually join two.
+- If something had to ship tomorrow, what would it be?
+- What is left for later? Name it, so the spec can list it as out of scope.
+
 Once the user confirms you have reached a shared understanding, write the docs in one pass:
 
 1. Resolve `<root>` per the `## Agent skills` block in CLAUDE.md. Read `<root>/GLOSSARY.md` and `<root>/adr/` if they exist.
