@@ -106,6 +106,9 @@ Mantén los pasos 1-4 en una sola ventana de contexto. La higiene de contexto y 
 | `implement` | Implementa un ticket o spec con `/tdd` y `/code-review`. |
 | `implement-spec` | Implementa un spec completo: subagentes en paralelo sobre el grafo de tareas. |
 | `tdd` | Desarrollo test-first, un slice red-green cada vez, con refactor al terminar en verde. |
+| `mutation-testing` | Busca tests débiles comprobando si pequeños cambios en el código harían fallar alguno. |
+| `bugmagnet` | Escribe tests de casos límite de un módulo y documenta los bugs que aparecen. |
+| `test-desiderata` | Evalúa los tests con las 12 propiedades de Kent Beck. |
 | `code-review` | Revisa un diff en dos ejes (estándares y spec) con subagentes paralelos. |
 | `pr` | Cómo escribir el cuerpo de una PR: visual mínimo, evidencia antes/después, puerta de una o dos vías. |
 | `retro` | Retrospectiva de una sesión; sugiere cambios en el entorno del agente. |
@@ -164,3 +167,5 @@ La `description` decide cuándo se carga la skill, así que dice *qué hace* y *
 ## Créditos
 
 `skills/engineering/pr` reproduce el menú de visuales de la skill `show-me` de [Dex Horthy](https://github.com/dexhorthy); ver [`CREDITS.md`](skills/engineering/pr/CREDITS.md).
+
+`mutation-testing`, `bugmagnet`, `test-desiderata` y parte de `tdd` vienen de [stepwise-dev](https://github.com/nikeyes/stepwise-dev), de Jorge Castro (Apache-2.0). Cada skill detalla sus cambios en su `CREDITS.md`; la licencia está en [`third-party/stepwise-dev`](third-party/stepwise-dev/).

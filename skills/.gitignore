@@ -1,4 +1,5 @@
 /bob
+/bugmagnet
 /codebase-design
 /code-review
 /diagnosing-bugs
@@ -7,11 +8,13 @@
 /implement
 /implement-spec
 /improve-codebase-architecture
+/mutation-testing
 /prototype
 /pr
 /research
 /retro
 /tdd
+/test-desiderata
 /to-spec
 /to-tickets
 /triage
