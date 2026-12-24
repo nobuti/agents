@@ -43,7 +43,7 @@ When the user states how something works, check whether the code agrees. If you 
 
 ### Update GLOSSARY.md inline
 
-When a term is resolved, update `<root>/GLOSSARY.md` right there. Don't batch these up: capture them as they happen. Use the format in [GLOSSARY-FORMAT.md](./GLOSSARY-FORMAT.md).
+When a term is resolved, update `<root>/GLOSSARY.md` right there. Don't batch these up: capture them as they happen. During a `/grill-with-docs` interview, leave them for its single docs pass at the end. Use the format in [GLOSSARY-FORMAT.md](./GLOSSARY-FORMAT.md).
 
 `<root>/GLOSSARY.md` should be totally devoid of implementation details. Do not treat `<root>/GLOSSARY.md` as a spec, a scratch pad, or a repository for implementation decisions. It is a glossary and nothing else.
 
