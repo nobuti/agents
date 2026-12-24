@@ -38,8 +38,8 @@ Cada playbook es un archivo en [`skills/engineering/bob/playbooks/`](skills/engi
 | Playbook | Cuándo | Pasos |
 | --- | --- | --- |
 | `feature` | Una idea que construir, de afinarla a entregarla. | `/grill-with-docs` → (`/prototype`) → `/to-spec` → `/to-tickets` → `/implement` o `/implement-spec` → `/retro` |
-| `bug` | Algo roto, que lanza error, falla o va lento. | `/diagnosing-bugs` (feedback loop primero) → `/tdd` con test de regresión → `/code-review` |
-| `quick` | Cambio pequeño y concreto, sin spec. | `/tdd` → `/code-review`. Escala a `feature` si toca más de ~3 archivos, pide una decisión de diseño, ocupa varias sesiones o hay una duda sin resolver. |
+| `bug` | Algo roto, que lanza error, falla o va lento. | `/diagnosing-bugs` (feedback loop primero) → `/tdd` con test de regresión → `/test-gates` → `/code-review` |
+| `quick` | Cambio pequeño y concreto, sin spec. | `/tdd` → `/test-gates` → `/code-review`. Escala a `feature` si toca más de ~3 archivos, pide una decisión de diseño, ocupa varias sesiones o hay una duda sin resolver. |
 | `triage` | Issues que llegan crudos (reportes, peticiones). Nunca los que salen de `/to-tickets`. | `/triage` con los roles de `<root>/config.md` |
 | `wayfinder` | Esfuerzo enorme y difuso, demasiado grande para una sesión. | `/wayfinder` → al despejar el mapa, `/to-spec` y continúa como `feature` |
 | `architecture` | Mantenimiento: que el código sea mejor para agentes. | `/improve-codebase-architecture` → eliges un candidato → `feature` desde `/grill-with-docs` |

@@ -28,6 +28,7 @@ No request given? Ask one line: "What do you want to do?" Do not list skills.
 | "The playbook is obvious, skip the proposal" | Propose and wait for confirmation |
 | "Step is irrelevant, drop it" | Keep it visible with a one-line reason |
 | "The subagent said tests pass" | Run them and show the output |
+| "Tests are green, skip the gates" | Run `/test-gates` and show survivors and bugs |
 | "Done, looks right" | Show per-criterion evidence or label "Unverified" |
 | "I'll just fix it myself" | Delegate implementation per models.md unless trivial |
 | "New topic, same playbook" | Ask for "new task" and re-classify |
