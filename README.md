@@ -105,7 +105,7 @@ Mantén los pasos 1-4 en una sola ventana de contexto. La higiene de contexto y 
 | `to-tickets` | Divide un plan en tickets tracer-bullet con aristas de bloqueo. |
 | `implement` | Implementa un ticket o spec con `/tdd` y `/code-review`. |
 | `implement-spec` | Implementa un spec completo: subagentes en paralelo sobre el grafo de tareas. |
-| `tdd` | Desarrollo test-first, un slice red-green cada vez. |
+| `tdd` | Desarrollo test-first, un slice red-green cada vez, con refactor al terminar en verde. |
 | `code-review` | Revisa un diff en dos ejes (estándares y spec) con subagentes paralelos. |
 | `pr` | Cómo escribir el cuerpo de una PR: visual mínimo, evidencia antes/después, puerta de una o dos vías. |
 | `retro` | Retrospectiva de una sesión; sugiere cambios en el entorno del agente. |

@@ -1,0 +1,101 @@
+Claude Code Workflow - Local Setup
+Copyright 2025 Jorge Castro
+
+This product includes software developed from the HumanLayer project
+(https://github.com/humanlayer/humanlayer).
+
+================================================================================
+
+The following components are derived from HumanLayer:
+Copyright (c) 2024, humanlayer Authors
+Licensed under the Apache License, Version 2.0
+
+- Claude Code slash commands in commands/
+  - create_plan.md (modified)
+  - iterate_plan.md (modified)
+  - implement_plan.md (modified)
+  - validate_plan.md (modified)
+  - research_codebase.md (modified)
+  - commit.md (modified)
+
+- Claude Code agents in agents/
+  - codebase-locator.md (modified)
+  - codebase-analyzer.md (modified)
+  - codebase-pattern-finder.md (modified)
+  - thoughts-locator.md (modified)
+  - thoughts-analyzer.md (modified)
+
+- Metadata generation script
+  - skills/thoughts-management/scripts/thoughts-metadata (derived from hack/spec_metadata.sh, modified)
+
+All modifications include:
+- Adaptation for local-only operation (removed HumanLayer Cloud dependencies)
+- Integration with local thoughts/ directory system
+- Addition of metadata generation scripts
+- Enhanced documentation and examples
+
+The original HumanLayer project can be found at:
+https://github.com/humanlayer/humanlayer
+
+================================================================================
+
+This workflow was inspired by Ashley Ha's article:
+"I mastered the Claude Code workflow"
+https://medium.com/@ashleybcha/i-mastered-the-claude-code-workflow-d7ea726b38fd
+
+================================================================================
+
+The following Agent Skills are derived from the skill-factory project by eferro:
+Copyright (c) eferro
+Licensed under the Apache License, Version 2.0
+https://github.com/eferro/skill-factory
+
+- core/skills/hamburger-method/ (from output_skills/practices/hamburger-method)
+- core/skills/small-safe-steps/ (from output_skills/practices/small-safe-steps)
+- core/skills/story-splitting/ (from output_skills/practices/story-splitting)
+- core/skills/test-desiderata/ (from output_skills/testing/test-desiderata)
+- core/skills/mutation-testing/ (from output_skills/testing/mutation-testing)
+- core/skills/tdd/references/zombies.md (from output_skills/testing/tdd/references/zombies.md)
+
+Note: the hamburger-method and story-splitting skills ultimately credit
+Gojko Adzic as the author of the underlying techniques; test-desiderata
+credits Kent Beck; mutation-testing derives from Paul Hammond's skill
+(see below). The skill-factory repository is the upstream source from
+which these SKILL.md files were adapted.
+
+================================================================================
+
+The following Agent Skills are derived from mattpocock/skills:
+Copyright (c) Matt Pocock
+Licensed under the MIT License
+https://github.com/mattpocock/skills
+
+- core/skills/grill-me/ (from skills/productivity/grill-me)
+- core/skills/tdd/ (from skills/engineering/tdd)
+  - SKILL.md and all references/ files (deep-modules.md, interface-design.md,
+    mocking.md, refactoring.md, tests.md) adapted as-is
+  - references/zombies.md sourced from eferro/skill-factory (see below)
+
+================================================================================
+
+The following component is derived from the BugMagnet AI Assistant:
+Copyright (c) Gojko Adzic
+Licensed under the MIT License
+https://github.com/gojko/bugmagnet-ai-assistant
+
+- core/skills/bugmagnet/SKILL.md (adapted from commands/bugmagnet.md)
+  - Wrapped as a Claude Code Agent Skill with frontmatter and attribution
+  - Original workflow content preserved
+
+================================================================================
+
+The following component is derived, through eferro/skill-factory, from
+Paul Hammond's mutation-testing skill:
+Copyright (c) 2024 Paul Hammond
+Licensed under the MIT License
+https://github.com/citypaul/.dotfiles
+
+- core/skills/mutation-testing/ (from claude/.claude/skills/mutation-testing)
+  - Tool references rewritten for current mutmut, StrykerJS and PIT
+  - Java and Kotlin references added
+  - Workflow adapted to hand surviving mutants to the tdd skill
